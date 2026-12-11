@@ -1,4 +1,4 @@
-# V10.0 Personal AI OS
+# V10.0.1 Personal AI OS
 
 Trang Trung tâm, giao diện sáng/tối tối giản và logo mới. Để cài biểu tượng màn hình chính ổn định, triển khai toàn bộ PWA, giữ thư mục icons, manifest và sw.js. Bản HTML một tệp dùng biểu tượng nhúng; iOS có thể không nhận biểu tượng nhúng. Giữ nguyên schema 8. Sao lưu trước khi cập nhật.
 
