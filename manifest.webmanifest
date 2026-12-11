@@ -1,8 +1,33 @@
 {
-  "id": "./", "name": "MY DAILY 365 – Quản lý công việc cá nhân", "short_name": "MY DAILY 365", "description": "Làm việc khoa học, sống chủ động.", "lang": "vi", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#f7f7f5", "orientation": "any",
+  "id": "./",
+  "name": "MY DAILY 365 – Personal AI OS",
+  "short_name": "MY DAILY 365",
+  "description": "Làm việc khoa học, sống chủ động.",
+  "lang": "vi",
+  "start_url": "./index.html#hub",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f5f5f5",
+  "orientation": "any",
   "icons": [
-    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
-    {"src":"./icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
