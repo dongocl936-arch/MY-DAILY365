@@ -1,3 +1,44 @@
+# V25.0.0 – Hệ sinh thái cá nhân
+
+Trung tâm tích hợp truy cập 25 phân hệ, tìm kiếm cục bộ 5 nhóm, tổng hợp ngày/tuần/tháng/năm và liên kết công việc với dự án/mục tiêu. Giữ Schema 8.
+
+# V24.0.0
+- Mở rộng ghi chú với PARA, thẻ, nguồn, liên kết và tìm kiếm không dấu.
+- Cập nhật cache PWA.
+
+# V23.0.0 – Personal Goal Management
+
+- Tầm nhìn 1/3/5 năm hoặc tùy chọn; ngày bắt đầu và hạn do người dùng đặt.
+- Nhãn SMART/OKR, lý do và cách đo; cột mốc đánh dấu thủ công.
+- Cảnh báo tiến độ tuyến tính với dung sai 5 điểm phần trăm; đánh giá gần nhất.
+- Giữ Schema 8 và liên kết công việc hiện có. Không tự tính hạn theo tầm nhìn.
+
+# V22.0.0 – Personal Automation Engine
+
+- Điều kiện có việc chưa hoàn thành hôm nay.
+- Tổng kết 7 ngày gần nhất thành ghi chú.
+- Hai mẫu quy trình mới: nhắc việc còn lại và tổng kết tuần.
+- Giữ nguyên cơ chế xác nhận, tự chạy chỉ khi trang mở và được cấp phép.
+- Schema 8 giữ nguyên.
+
+# V21.0.0 – Trợ lý cá nhân nâng cao
+
+- Phát hiện cặp công việc chưa hoàn thành trùng giờ trong ngày.
+- Gợi ý việc chưa có giờ theo ngân sách 30/60/120/180 phút, hôm nay hoặc ngày mai.
+- Cảnh báo mục tiêu chưa đạt đến hạn trong 7 ngày hoặc quá hạn.
+- Giữ Schema 8, xử lý theo quy tắc cục bộ; không tự đổi lịch.
+
+# V20.0.2
+
+- Tối ưu bố cục responsive, menu cuộn độc lập, vùng an toàn màn hình, SVG điều hướng, biểu mẫu và bảng.
+- Giữ nguyên dữ liệu và logic nghiệp vụ. Sao lưu JSON trước khi cập nhật toàn bộ tệp ở thư mục gốc GitHub Pages.
+- Chưa nghiệm thu trên trình duyệt thực tế.
+
+# V20.0.1
+- Chặn gửi biểu mẫu lặp trong khi lưu; mở lại nút khi kết thúc.
+- Tách cache PWA theo phạm vi website; chỉ đọc cache phiên bản hiện tại.
+- Giữ Schema 8, giao diện và các phân hệ.
+
 # V19.0.0
 
 Báo cáo ngày, tuần, tháng, quý, năm đến hôm nay; tổng hợp công việc, thời gian, thói quen, tài chính và ảnh chụp mục tiêu/dự án hiện tại. Xuất CSV có xác nhận. Giữ Schema 8. Sao lưu JSON trước khi cập nhật GitHub Pages; tải các tệp ZIP đã giải nén vào thư mục gốc.
@@ -53,3 +94,22 @@ Bổ sung Trợ lý thông minh trong nhóm Trợ lý và công cụ: ưu tiên,
 ## V20.0.0 FULL
 - Tối ưu kiểm tra liên kết dữ liệu bằng Set; bổ sung tải bản sao trước khi khôi phục; chờ xử lý bất đồng bộ; cập nhật cache PWA và fallback HTTP. Giữ Schema 8 và 25 mục điều hướng.
 - Xem TEST-REPORT.md về giới hạn kiểm thử.
+
+## V20.0.3
+- Bản sao tùy chọn AES-256-GCM, PBKDF2 SHA-256 600000 vòng, salt và IV ngẫu nhiên.
+- Nhập JSON mã hóa hoặc JSON cũ; xác nhận trước khi tải bản sao rõ khi khôi phục.
+- Giữ Schema 8, cập nhật cache PWA.
+
+## V20.0.4
+Xem trước bản sao, chọn nhóm khôi phục, chặn ID trùng nhóm chính, nhập mật khẩu dạng che ký tự, giữ dữ liệu trong bộ nhớ khi ghi thất bại.
+
+## V20.0.5 STABLE
+- Chờ hàng đợi ghi trước khi tạo dữ liệu khôi phục; cập nhật giao diện khi ghi khôi phục thất bại.
+- Thông báo lỗi giao dịch IndexedDB bị hủy; tránh đóng hộp thoại đã đóng.
+- Service Worker trả thông báo 503 khi không có bản ngoại tuyến.
+- Giữ Schema 8 và các phân hệ hiện có.
+
+## V30.0.0
+- Thêm ba trang Sinh hoạt, Học tập, Phân tích tổng hợp; tìm kiếm thêm hai nhóm dữ liệu; bổ sung nhóm phục hồi.
+- Flashcard với lịch ôn theo khoảng cố định; liên kết học tập với dữ liệu hiện có.
+- Cập nhật cache PWA; giữ Schema 8 và giao diện cũ.

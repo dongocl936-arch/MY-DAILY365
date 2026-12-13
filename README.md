@@ -1,3 +1,43 @@
+# V25.0.0 – Hệ sinh thái cá nhân
+
+Trung tâm tích hợp truy cập 25 phân hệ, tìm kiếm cục bộ 5 nhóm, tổng hợp ngày/tuần/tháng/năm và liên kết công việc với dự án/mục tiêu. Giữ Schema 8.
+
+# MY DAILY 365 V24.0.0
+
+Kho tri thức: PARA, thẻ, nguồn, liên kết hai chiều theo ID, tìm kiếm nhiều từ không dấu, câu lệnh nghiên cứu thủ công. Giữ Schema 8; ghi chú cũ mặc định Hộp thu. Không tự gửi dữ liệu.
+
+# V23.0.0 – Personal Goal Management
+
+- Tầm nhìn 1/3/5 năm hoặc tùy chọn; ngày bắt đầu và hạn do người dùng đặt.
+- Nhãn SMART/OKR, lý do và cách đo; cột mốc đánh dấu thủ công.
+- Cảnh báo tiến độ tuyến tính với dung sai 5 điểm phần trăm; đánh giá gần nhất.
+- Giữ Schema 8 và liên kết công việc hiện có. Không tự tính hạn theo tầm nhìn.
+
+# V22.0.0 – Personal Automation Engine
+
+- Điều kiện có việc chưa hoàn thành hôm nay.
+- Tổng kết 7 ngày gần nhất thành ghi chú.
+- Hai mẫu quy trình mới: nhắc việc còn lại và tổng kết tuần.
+- Giữ nguyên cơ chế xác nhận, tự chạy chỉ khi trang mở và được cấp phép.
+- Schema 8 giữ nguyên.
+
+# V21.0.0 – Trợ lý cá nhân nâng cao
+
+- Phát hiện cặp công việc chưa hoàn thành trùng giờ trong ngày.
+- Gợi ý việc chưa có giờ theo ngân sách 30/60/120/180 phút, hôm nay hoặc ngày mai.
+- Cảnh báo mục tiêu chưa đạt đến hạn trong 7 ngày hoặc quá hạn.
+- Giữ Schema 8, xử lý theo quy tắc cục bộ; không tự đổi lịch.
+
+# V20.0.2
+
+- Tối ưu bố cục responsive, menu cuộn độc lập, vùng an toàn màn hình, SVG điều hướng, biểu mẫu và bảng.
+- Giữ nguyên dữ liệu và logic nghiệp vụ. Sao lưu JSON trước khi cập nhật toàn bộ tệp ở thư mục gốc GitHub Pages.
+- Chưa nghiệm thu trên trình duyệt thực tế.
+
+# MY DAILY 365 V20.0.1
+
+Sao lưu JSON trước khi cập nhật. Giải nén ZIP, tải các tệp vào thư mục gốc GitHub Pages, giữ nguyên địa chỉ website. Kiểm tra tạo/sửa công việc, tải lại, khôi phục và ngoại tuyến.
+
 # V19.0.0
 
 Báo cáo ngày, tuần, tháng, quý, năm đến hôm nay; tổng hợp công việc, thời gian, thói quen, tài chính và ảnh chụp mục tiêu/dự án hiện tại. Xuất CSV có xác nhận. Giữ Schema 8. Sao lưu JSON trước khi cập nhật GitHub Pages; tải các tệp ZIP đã giải nén vào thư mục gốc.
@@ -100,3 +140,15 @@ Trong Ghi chú, chọn phân loại, chủ đề, tiến độ và liên kết H
 
 ## V20.0.0 FULL
 Giải nén ZIP, sao lưu JSON và xác nhận tệp đã tải xuống, tải các tệp ở thư mục gốc lên nhánh main của kho GitHub Pages hiện tại. Giữ nguyên địa chỉ trang và không xóa dữ liệu trình duyệt. Kiểm tra lại các chức năng trước khi dùng dữ liệu thật. Xem TEST-REPORT.md.
+
+## V20.0.3: Bản sao mã hóa
+Trong Cài đặt chọn Xuất mã hóa, nhập mật khẩu riêng ít nhất 12 ký tự. Nhập lại qua Nhập dữ liệu. Cần HTTPS/Web Crypto. Không lưu mật khẩu; mất mật khẩu không thể phục hồi. Giới hạn dữ liệu rõ 14 MiB, tệp nhập 20 MiB. Dữ liệu trên thiết bị, CSV và JSON thường không được mã hóa. Hộp nhập mật khẩu khi khôi phục là prompt trình duyệt, có thể hiện rõ ký tự. Khôi phục vẫn yêu cầu tải JSON rõ hiện tại; có thể hủy.
+
+## V20.0.4
+Cài đặt → Nhập dữ liệu → xem trước → chọn nhóm thay thế. Sao lưu mã hóa thủ công trước nếu cần bảo mật. Không hợp nhất bản sao.
+
+## V20.0.5 STABLE
+Bản củng cố ổn định, không thêm phân hệ. Sao lưu trước khi cập nhật. STABLE là tên mốc, chưa phải chứng nhận nghiệm thu. Xem TEST-REPORT.md.
+
+## V30.0.0
+Bổ sung nhật ký sinh hoạt tự nguyện, quản lý học tập, flashcard ôn tập thủ công, liên kết học tập với mục tiêu/dự án/ghi chú, tổng hợp tuần/tháng/năm. Dữ liệu mới dùng Schema 8 với trường tùy chọn. Không nhập dữ liệu sức khỏe nhạy cảm trên thiết bị dùng chung; bản sao thường không mã hóa. Không có chẩn đoán, thông báo nền hoặc đồng bộ sức khỏe. Triển khai bằng cách giải nén vào thư mục gốc GitHub Pages, sao lưu trước khi nâng cấp.

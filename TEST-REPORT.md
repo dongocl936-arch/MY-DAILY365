@@ -1,6 +1,4 @@
-# V20.0.0 FULL – báo cáo kiểm tra
-- Nguồn: ZIP V19.0.0; giữ 25 mục điều hướng và Schema 8.
-- Đạt: node --check các script nhúng, app.js, sw.js, server.mjs; JSON manifest và đường dẫn icon; kiểm đếm 25 mục điều hướng.
-- Đã sửa: kiểm tra liên kết mục tiêu/dự án bằng Set; tải bản sao trước khi khôi phục JSON; chờ callback bất đồng bộ trước khi lưu; fallback PWA khi HTTP không thành công.
-- Chromium/Playwright: truy cập localhost và file đều bị ERR_BLOCKED_BY_ADMINISTRATOR. Không xác nhận khởi động, nút, lưu trữ, khôi phục, offline hoặc bố cục thực tế. Chưa triển khai GitHub Pages.
-- Bản sao JSON không mã hóa; trình duyệt có thể chặn tải xuống, nên người dùng cần tự xác nhận đã lưu bản sao trước khi khôi phục. Tích hợp trực tuyến tùy chọn kế thừa chưa được kiểm toán toàn diện. FULL là tên mốc, không phải chứng nhận nghiệm thu.
+# V30.0.0 – Báo cáo kiểm thử
+- Đạt: node --check cho ba script nội tuyến, app.js, sw.js, server.mjs; manifest JSON hợp lệ.
+- Chưa kiểm thử: thao tác trình duyệt, IndexedDB, khôi phục, hồi quy, PWA ngoại tuyến, thiết bị di động, triển khai GitHub Pages.
+- Phạm vi: nhật ký sinh hoạt dạng văn bản, học tập và flashcard, tổng hợp tuần/tháng/năm. Chưa có nhắc uống nước tự động, thống kê học tập theo thời lượng, báo cáo tùy chỉnh hoặc kiểm thử tổng thể. Không tuyên bố FULL theo nghĩa đã hoàn thành mọi đặc tả.
