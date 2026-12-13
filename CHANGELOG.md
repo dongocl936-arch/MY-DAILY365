@@ -1,3 +1,26 @@
+# V30.0.4 – Mobile & PWA
+
+- Cỡ chữ nhập liệu 16px trên điện thoại, vùng an toàn và chiều cao động.
+- Kiểm tra cập nhật khi quay lại ứng dụng sau 5 phút; thông báo khi service worker đổi, không tự tải lại.
+- Bỏ hai tệp legacy không dùng khỏi danh sách cache bắt buộc; giữ nguyên mã nguồn và Schema 8.
+- Chưa kiểm thử thiết bị thật hoặc ngoại tuyến.
+
+# V30.0.3 – Security & Data Integrity
+- Kiểm tra cấu trúc JSON, khóa nguy hiểm, độ sâu, số nút và ID trùng trước khi phục hồi.
+- Chặn xung đột ID khi phục hồi từng nhóm trước chuẩn hóa.
+- Giữ Schema 8, cập nhật cache.
+
+# V30.0.2 – Giao diện
+
+- Nhóm điều hướng thu gọn, tự mở nhóm đang xem.
+- Điều chỉnh bố cục màn hình nhỏ, vùng an toàn và nút thao tác.
+- Giữ Schema 8 và chức năng cũ.
+
+# V30.0.1 STABLE
+
+- Bỏ cấu hình Azure lưu trữ legacy; cập nhật cache PWA và xác thực lại HTML khi có mạng. Giữ Schema 8.
+- Nếu repository còn workflow Azure, vào Actions > Disable workflow. Upload ZIP không tự xóa tệp cũ. Giữ pages-build-deployment và .nojekyll. Sao lưu trước khi nâng cấp.
+
 # V25.0.0 – Hệ sinh thái cá nhân
 
 Trung tâm tích hợp truy cập 25 phân hệ, tìm kiếm cục bộ 5 nhóm, tổng hợp ngày/tuần/tháng/năm và liên kết công việc với dự án/mục tiêu. Giữ Schema 8.
@@ -113,3 +136,6 @@ Xem trước bản sao, chọn nhóm khôi phục, chặn ID trùng nhóm chính
 - Thêm ba trang Sinh hoạt, Học tập, Phân tích tổng hợp; tìm kiếm thêm hai nhóm dữ liệu; bổ sung nhóm phục hồi.
 - Flashcard với lịch ôn theo khoảng cố định; liên kết học tập với dữ liệu hiện có.
 - Cập nhật cache PWA; giữ Schema 8 và giao diện cũ.
+
+## V30.0.5 STABLE
+- Dừng khởi động khi đọc IndexedDB đã mở thất bại; mở rộng kiểm tra ID trùng liên nhóm. Giữ Schema 8. Xem TEST-REPORT.md.

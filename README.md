@@ -1,3 +1,21 @@
+# V30.0.4 – Mobile & PWA
+
+- Cỡ chữ nhập liệu 16px trên điện thoại, vùng an toàn và chiều cao động.
+- Kiểm tra cập nhật khi quay lại ứng dụng sau 5 phút; thông báo khi service worker đổi, không tự tải lại.
+- Bỏ hai tệp legacy không dùng khỏi danh sách cache bắt buộc; giữ nguyên mã nguồn và Schema 8.
+- Chưa kiểm thử thiết bị thật hoặc ngoại tuyến.
+
+# V30.0.3 – Giao diện
+
+- Nhóm điều hướng thu gọn, tự mở nhóm đang xem.
+- Điều chỉnh bố cục màn hình nhỏ, vùng an toàn và nút thao tác.
+- Giữ Schema 8 và chức năng cũ.
+
+# V30.0.1 STABLE
+
+- Bỏ cấu hình Azure lưu trữ legacy; cập nhật cache PWA và xác thực lại HTML khi có mạng. Giữ Schema 8.
+- Nếu repository còn workflow Azure, vào Actions > Disable workflow. Upload ZIP không tự xóa tệp cũ. Giữ pages-build-deployment và .nojekyll. Sao lưu trước khi nâng cấp.
+
 # V25.0.0 – Hệ sinh thái cá nhân
 
 Trung tâm tích hợp truy cập 25 phân hệ, tìm kiếm cục bộ 5 nhóm, tổng hợp ngày/tuần/tháng/năm và liên kết công việc với dự án/mục tiêu. Giữ Schema 8.
@@ -152,3 +170,9 @@ Bản củng cố ổn định, không thêm phân hệ. Sao lưu trước khi c
 
 ## V30.0.0
 Bổ sung nhật ký sinh hoạt tự nguyện, quản lý học tập, flashcard ôn tập thủ công, liên kết học tập với mục tiêu/dự án/ghi chú, tổng hợp tuần/tháng/năm. Dữ liệu mới dùng Schema 8 với trường tùy chọn. Không nhập dữ liệu sức khỏe nhạy cảm trên thiết bị dùng chung; bản sao thường không mã hóa. Không có chẩn đoán, thông báo nền hoặc đồng bộ sức khỏe. Triển khai bằng cách giải nén vào thư mục gốc GitHub Pages, sao lưu trước khi nâng cấp.
+
+## V30.0.3
+Bản sao nhập được kiểm tra cấu trúc, giới hạn độ sâu 40 và 500.000 nút. Không thay đổi Schema 8. Sao lưu trước khi nâng cấp.
+
+## V30.0.5 STABLE
+Bản bảo trì: kiểm tra ID liên nhóm và bảo vệ khi đọc IndexedDB lỗi. Sao lưu trước khi cập nhật. Xem TEST-REPORT.md về giới hạn kiểm thử.
