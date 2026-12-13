@@ -1,3 +1,37 @@
+# V19.0.0
+
+Báo cáo ngày, tuần, tháng, quý, năm đến hôm nay; tổng hợp công việc, thời gian, thói quen, tài chính và ảnh chụp mục tiêu/dự án hiện tại. Xuất CSV có xác nhận. Giữ Schema 8. Sao lưu JSON trước khi cập nhật GitHub Pages; tải các tệp ZIP đã giải nén vào thư mục gốc.
+
+# V18.0.0
+
+Bổ sung Trợ lý thông minh trong nhóm Trợ lý và công cụ: ưu tiên, quá hạn, tổng kết tuần, kế hoạch ngày mai, mục tiêu và câu lệnh tổng hợp để sao chép thủ công. Không đổi Schema 8. Không thêm API.
+
+# MY DAILY 365 V17.0.0
+
+Tài chính: mở mục Tài chính trong menu Tổ chức. Chọn ngày và kỳ thống kê; thêm thu chi, ngân sách tháng, mục tiêu tiết kiệm. CSV xuất các giao dịch trong kỳ. JSON chung chứa dữ liệu tài chính. Sao lưu trước khi cập nhật; giải nén và tải các tệp vào thư mục gốc GitHub Pages, giữ nguyên URL. Không kết nối ngân hàng.
+
+# V16.0.0
+
+Kanban bốn trạng thái, mốc hoàn thành và một liên kết tài liệu mỗi dự án. Giữ Schema 8. Sao lưu JSON trước khi cập nhật; tải toàn bộ tệp lên thư mục gốc GitHub Pages.
+
+# V15.0.0
+
+- Thống kê thói quen tuần, tháng, năm đến ngày hiện tại.
+- Sáu mẫu thói quen tùy chọn; không tự thêm dữ liệu.
+- Tổng quan mục tiêu đã đạt và đang thực hiện.
+- Giữ Schema 8, không đổi khóa lưu trữ.
+- GitHub Pages: sao lưu JSON, giải nén và tải các tệp vào thư mục gốc nhánh triển khai.
+
+# V12.0.0 — Quản lý công việc
+Chọn trạng thái GTD và mục tiêu trong hộp sửa công việc; lọc tại trang Công việc. Sao lưu JSON trước khi cập nhật. Tải các tệp giải nén lên thư mục gốc GitHub Pages, giữ nguyên địa chỉ trang.
+
+# Cập nhật V12.0.0
+Giải nén ZIP, sao lưu dữ liệu từ ứng dụng cũ, tải các tệp vào thư mục gốc GitHub Pages hiện tại. Không xóa dữ liệu trình duyệt. Trang chủ mới ưu tiên việc cần làm; các phân hệ cũ nằm trong menu.
+
+# MY DAILY 365 V12.0.0 STABLE
+
+Sao lưu JSON trước khi cập nhật. Giữ schema 8. Giải nén ZIP và tải các tệp lên gốc nhánh main; biểu tượng nằm ở gốc, không phải icons/. Settings → Pages → main → /(root). Giữ nguyên URL và không xóa dữ liệu trang. index.html là mã thực thi chính; app.js và styles.css giữ để tham chiếu. Đồng bộ cloud tùy chọn có thể phát sinh chi phí. Các hướng dẫn bên dưới là lịch sử.
+
 # V10.0.1 Personal AI OS
 
 Trang Trung tâm, giao diện sáng/tối tối giản và logo mới. Để cài biểu tượng màn hình chính ổn định, triển khai toàn bộ PWA, giữ thư mục icons, manifest và sw.js. Bản HTML một tệp dùng biểu tượng nhúng; iOS có thể không nhận biểu tượng nhúng. Giữ nguyên schema 8. Sao lưu trước khi cập nhật.
@@ -57,3 +91,12 @@ Mở menu Tự động hóa. Tạo quy trình hoặc dùng 4 mẫu có sẵn. Ch
 Tự chạy mặc định tắt. Để tự tạo mục mới, bật quyền tự chạy trong từng quy trình, rồi bật chế độ tự chạy trong phiên. Chỉ chạy khi trang hiển thị; kiểm tra mỗi 15 giây. Không chạy nền, không hồi tố ngày trước, không gửi email hay dữ liệu ra ngoài. Chỉ dùng một tab/thiết bị để tự chạy, tránh ghi đè dữ liệu cục bộ hoặc xung đột đồng bộ. Chế độ tự chạy tắt khi tải lại, nhập bản sao hoặc sửa quy trình. Nhật ký lưu 200 lượt. Xóa quy trình không xóa việc đã tạo. Không có hoàn tác workflow; có thể sửa/xóa từng mục thủ công.
 
 V6.0 đọc bản sao V1.0–V5.0 và giữ khóa lưu trữ cũ. Sao lưu trước khi cập nhật; không khôi phục bản V6 vào bản cũ. Các chức năng AI trực tuyến/Supabase vẫn cần cấu hình riêng.
+
+## V13.0.0
+Mở Lịch để chọn ngày/tuần/tháng/năm và lọc lĩnh vực. Mở Kết nối lịch để nhập hoặc xuất ICS. Nhập ICS chỉ hỗ trợ sự kiện đơn lẻ, ngày bắt đầu, giờ địa phương hoặc UTC; không hỗ trợ TZID, chuỗi lặp, thời lượng gốc. Thời lượng mặc định 30 phút. Sao lưu JSON trước khi cập nhật; giải nén ZIP và tải nội dung thư mục gốc lên nhánh GitHub Pages hiện tại. Không xóa dữ liệu trình duyệt.
+
+## V15.0.0 – Kho tri thức
+Trong Ghi chú, chọn phân loại, chủ đề, tiến độ và liên kết HTTP/HTTPS. Tìm kiếm theo tiêu đề, nội dung, chủ đề hoặc URL; kết hợp bộ lọc phân loại và tiến độ. Ghi chú cũ mặc định là Ghi chú / Chưa thực hiện. Sao lưu JSON trước khi cập nhật. Giải nén ZIP và tải các tệp vào thư mục gốc GitHub Pages, giữ nguyên địa chỉ trang.
+
+## V20.0.0 FULL
+Giải nén ZIP, sao lưu JSON và xác nhận tệp đã tải xuống, tải các tệp ở thư mục gốc lên nhánh main của kho GitHub Pages hiện tại. Giữ nguyên địa chỉ trang và không xóa dữ liệu trình duyệt. Kiểm tra lại các chức năng trước khi dùng dữ liệu thật. Xem TEST-REPORT.md.
